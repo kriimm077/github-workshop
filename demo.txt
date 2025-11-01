@@ -1,1 +1,1 @@
-in this workshop we will cover basics of git and github and study more about git in detail
+some change 25cs067.
